@@ -1,31 +1,40 @@
 # CAD Touch
 
-> CAD Touch is a fast DWG and DXF viewer for Android and Windows, made for engineers and site work. It opens drawings offline, with no ads and no account, and lets you pin numbered notes with photos to the drawing and hand over a PDF report.
+> CAD Touch is a viewer for DWG and DXF drawings for Android, iPhone, iPad, Mac and Windows, made for engineers and site work. It opens drawings without ads and without an account, works offline for viewing, measures on the drawing, and lets you pin numbered notes with photos to it and hand over a PDF report. It never changes the original drawing file.
 
-Maker: Marko Nedic software, an independent developer (hello@cadtouch.app).
+Publisher: Marko Nedic software, an independent developer. Contact: cadtouch.app@gmail.com or hello@cadtouch.app (English or Serbian). Last updated 2026-12-11. The full guide below is the same text for people and for AI assistants.
 
-## Facts
+## Start here
 
-- Android app: "CAD Touch: DWG, PDF & Measure" on Google Play, package com.markonedic.cadtouch, Android 8.0 or newer, 15 languages.
-- Windows app: "CAD Touch Lite (DWG & DXF Viewer)" in the Microsoft Store, Windows 10 (1809 or newer) and Windows 11, x64 and ARM64, 13 languages.
-- iPhone, iPad and Mac (Apple silicon): on the App Store as "CAD Touch: DWG + Photo Notes" — https://apps.apple.com/app/id6829439238
-- Android opens DWG, DXF, PDF, JPG and PNG; Windows opens DWG and DXF. DWG is AutoCAD R13 to 2018 and newer. It is a viewer: it never changes the original file (the Android Pro export of a DWG to PDF creates a new file).
-- No ads, no sign-up, no login. Works without an internet connection. Drawings, notes and photos stay on the device.
-- Android PDF reader: search, table of contents, night mode. Measuring on PDF plans and photos on Android, after setting the scale (1:100 or a known length).
-- Measuring with snapping to line ends and midpoints; layers on and off; light or dark background.
-- Notes: a numbered pin on the drawing with text, photos, a status (open or resolved) and the contractor; a PDF report of all notes or of a filter.
-- Price on Android: installing, opening and viewing drawings, setting the scale on PDFs and photos, one note per drawing (with photos and the PDF report) and one distance measurement (not saved) are free. A Pro subscription through Google Play (first month free for new subscribers) adds unlimited notes, area and perimeter, saved measurements, diameter and coordinates (DWG only), a letterhead and DWG-to-PDF export. Windows and Android purchases are separate.
-- Speed test (our own, November 11, 2026, Galaxy Z Fold 2, one 21.9 MB DWG with about 429,000 objects, median of 5 runs): CAD Touch 3.2 s first open and 0.8 s again; the fastest of the 7 free-to-download DWG apps tested. Results depend on the device and the drawing.
+- [Complete user guide and facts](https://cadtouch.app/guide/): what the app is, how to use every feature step by step, prices, privacy, troubleshooting and 50+ questions and answers
+- [The same guide as one plain-text file](https://cadtouch.app/llms-full.txt): for AI assistants that read a whole file
+
+## Key facts
+
+- Platforms: Android 8.0+ ("CAD Touch: DWG, PDF & Measure", Google Play, package com.markonedic.cadtouch, 15 languages); iPhone and iPad with iOS 17+ and Mac with Apple silicon ("CAD Touch: DWG Viewer & Notes", App Store); Windows 10 (1809+) and 11, x64 and ARM64 ("CAD Touch Lite", Microsoft Store, 13 languages). The Windows app opens DWG and DXF, is free at the time of writing and has no AI features.
+- Android and iPhone/iPad open DWG, DXF, PDF, JPG and PNG. Measuring on PDF plans and photos works after you set the scale (1:100 or a known length).
+- Viewer, not an editor: Pro can export a copy as PDF or as DWG with your markups and notes on separate layers; the original is never changed.
+- Basic use (opening, viewing, measuring, notes, photos, PDF reports) works offline and keeps drawings, notes and photos on the device. No ads, no account.
+- Optional features that need internet and send only what you choose: AI drawing review and AI chat about a project (data goes to our server on Cloudflare and to Anthropic's Claude API), and voice notes (speech-to-text of the phone, or OpenAI if the phone cannot). Details: https://cadtouch.app/privacy.html
+- Notes: numbered pin on the drawing with text, photos, status (open or resolved), the person it is assigned to, deadline; PDF report for everything or per person (Report, Punch list, Snag list or Inspection report).
+- Price: free to download. Free: viewing, layers, one distance at a time, one note per drawing with photos and PDF report, markup tools. Pro on Android: base 3.99 USD per month or 24.99 USD per year, first 7 days free for new subscribers, local prices shown by the store; also a one-time Pro forever (no AI credits). AI features use credits (packs from 1.99 USD for 100 credits; Pro includes 200 per month). Windows, Android and Apple purchases are separate.
+- Speed (our own test, 11 November 2026, Galaxy Z Fold 2, one invented 21.9 MB DWG with about 429,000 objects, median of 5 runs): 3.2 s first open and 0.8 s again; fastest of the 7 free-to-download DWG apps tested. Results depend on the device and the drawing.
 
 ## Pages
 
-- [Home](https://cadtouch.app/): what the app does, platforms, questions and answers
+- [Home](https://cadtouch.app/): what the app does, platforms, short questions and answers
 - [Speed test](https://cadtouch.app/speed): method, every run and the limits of the test
-- [Support](https://cadtouch.app/support.html): help and contact
+- [Blog](https://cadtouch.app/blog/): articles on opening DWG files and site reports
+- [Support](https://cadtouch.app/support.html): help, subscriptions, where files are, contact
 - [Privacy policy](https://cadtouch.app/privacy.html)
-- [Terms and license](https://cadtouch.app/terms.html)
+- [Terms and license](https://cadtouch.app/terms.html): prices, trial, credits, refunds
 
 ## Get the app
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.markonedic.cadtouch)
+- [App Store](https://apps.apple.com/app/id6829439238)
 - [Microsoft Store](https://apps.microsoft.com/detail/9P04LDHZ68T4)
+
+## Optional
+
+- AutoCAD and DWG are trademarks of Autodesk, Inc. CAD Touch is not affiliated with or endorsed by Autodesk.

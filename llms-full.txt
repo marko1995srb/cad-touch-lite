@@ -1,0 +1,494 @@
+# CAD Touch: complete user guide and facts
+
+> CAD Touch is a viewer for DWG and DXF drawings (Android, iPhone, iPad, Mac, Windows) with measuring, photo notes pinned to the drawing and PDF reports. No ads, no account, works offline. This file is the same text as https://cadtouch.app/guide/ in plain form. Last updated 2026-12-11.
+
+## Quick facts
+
+- CAD Touch is a viewer for DWG and DXF drawings with measuring, photo notes pinned to the drawing and PDF reports. It runs on Android, iPhone, iPad, Mac (Apple silicon) and Windows.
+- No ads, no account, no login. Opening, viewing, measuring and notes work without internet; AI review and voice notes are optional and need internet.
+- It is a viewer: it never changes the original drawing file.
+- Free: viewing, layers, one distance at a time, one note per drawing with photos and PDF report, markup tools. Pro (Android, iPhone, iPad): on Android 3.99 USD per month or 24.99 USD per year in base prices; first 7 days free for new subscribers.
+- Windows, Android and Apple purchases are separate. Nothing bought in one store unlocks another.
+- Stores: Google Play (CAD Touch: DWG, PDF & Measure), App Store (CAD Touch: DWG Viewer & Notes), Microsoft Store (CAD Touch Lite).
+- Support: cadtouch.app@gmail.com or hello@cadtouch.app. Publisher: Marko Nedic software, an independent developer.
+
+## 1. What CAD Touch is and who it is for
+
+CAD Touch is a viewer for DWG and DXF drawings (the file formats of AutoCAD and many other CAD programs) that runs on phones, tablets and computers. It is built for people who read drawings on site rather than draw them: engineers, site supervisors, contractors and foremen, architects, surveyors and tradespeople.
+
+The core of the app:
+
+- It opens DWG and DXF drawings on the device itself, with no internet connection, no account and no ads.
+- It shows layers, hatches and units, and lets you pan and zoom with your fingers.
+- It measures on the drawing with a crosshair that snaps to points.
+- It lets you pin numbered notes with photos on the exact spot, mark them open or resolved, assign them to a person, and hand over a PDF report (a punch list or snag list).
+- On Android and iPhone/iPad it also opens PDF plans and photos of plans, and it has optional AI drawing review, an AI chat about a project, and voice notes. These optional features need an internet connection and are explained in their own sections.
+
+CAD Touch is a viewer, not a drafting program. It never changes the original drawing file. Notes, markups and measurements are stored separately, next to the drawing, on your device.
+
+The publisher is Marko Nedic software, an independent developer. The app's slogan is "CAD Touch. Built for engineers."
+
+Typical uses:
+
+- Walking a building site with the drawing open and pinning every defect with a photo where it is.
+- Sending each contractor a PDF with only the notes assigned to them.
+- Checking a dimension on a plan without a laptop.
+- Opening a DWG that arrived by e-mail or chat on a phone that has no CAD program.
+- Reading a PDF plan and measuring on it after setting its scale.
+
+## 2. Platforms, names and where to get it
+
+The apps are sold and updated separately in each store. Their names differ slightly by store.
+
+- **Android:** "CAD Touch: DWG, PDF & Measure" on Google Play, package name com.markonedic.cadtouch. Android 8.0 or newer, 64-bit; phones, tablets and foldables. 15 languages. Link: https://play.google.com/store/apps/details?id=com.markonedic.cadtouch
+- **iPhone, iPad and Mac:** "CAD Touch: DWG Viewer & Notes" on the App Store (iPhone and iPad with iOS 17 or newer; Mac computers with Apple silicon, M1 or newer). Link: https://apps.apple.com/app/id6829439238 . Some features are released on Android and on iPhone and iPad at different times; the store page lists what the current version offers.
+- **Windows:** "CAD Touch Lite (DWG & DXF Viewer)" in the Microsoft Store. Windows 10 (version 1809 or newer) and Windows 11, x64 (Intel, AMD) and ARM64 (Snapdragon). 13 languages. It opens DWG and DXF. At the time of writing everything in the Windows app is free, and it has no AI features. Link: https://apps.microsoft.com/detail/9P04LDHZ68T4
+- **Huawei AppGallery:** a version exists there too; AI drawing review is not offered in it.
+
+Languages on Android: English, Serbian, German, French, Spanish, Italian, Portuguese, Russian, Polish, Turkish, Chinese (Simplified), Japanese, Hindi, Croatian and Slovenian. The Windows app has the first 13 of these (without Croatian and Slovenian). The App Store version does not include Serbian. You can change the language in Settings on the home screen.
+
+The website does not offer downloads of its own: every download button leads to the official store.
+
+Windows, Android and Apple purchases are separate. A subscription or purchase made in one store does not unlock the app in another store.
+
+## 3. Supported files and limits
+
+**What opens**
+
+- Android and iPhone/iPad: DWG, DXF, PDF, JPG and PNG (photos or scans of plans).
+- Windows: DWG and DXF.
+- DWG files (AutoCAD R13 to 2018 and newer formats) and DXF files.
+- Compressed archives (ZIP and RAR, and in newer versions also 7z and TAR) that contain drawings: the app lists the drawings inside and imports the ones you pick. Password-protected archives cannot be opened; unpack them in another app first.
+- A CAD Touch project file (.cadtouch): a drawing together with its notes, photos, markups and measurements, shared from another CAD Touch user.
+
+**What it does not do**
+
+- It does not edit or save drawings. The original DWG or DXF is never modified.
+- It shows the model space of a drawing, including hatch patterns. Paper-space layouts, external references (xrefs), embedded raster images and some annotation objects may not be displayed. Lines may be drawn without linetypes and lineweights. These limits come from the store description of the Android app; the store page shows the current list.
+- If a file does not open, see the troubleshooting section.
+- Password-protected PDFs can be read after entering the password, but measuring and notes need a PDF without a password.
+- Measurements are calculated from the file as it was drawn. Check important dimensions against the official project documents before relying on them.
+
+**Speed**
+
+In our own test on 11 November 2026, on a Samsung Galaxy Z Fold 2 (a phone from 2020, Android 13, Wi-Fi, on the charger), a 21.9 MB invented DWG drawing with about 429,000 objects opened in CAD Touch 1.7 in 3.2 seconds the first time and 0.8 seconds the second time (median of 5 runs, app fully closed before each run). It was the fastest of the 7 free-to-download DWG apps we tested; the next fastest needed 4.5 seconds. This is our own test, on one phone and one drawing, so your times can differ. The method, every single run and the limits are at https://cadtouch.app/speed .
+
+## 4. How to use it: step by step
+
+Menu and button names below are written as they appear in the English version of the app. Icons are named where the app shows an icon without a label.
+
+### 4.1 Open a drawing
+
+1. Install the app from your store.
+2. Open the app. On first start a short tutorial explains the basics; you can open it again later from About (Show tutorial again). A built-in "CAD Touch demo" drawing is in the list so that you can try the app before you have a drawing of your own.
+3. Open your own drawing in any of these ways (Android):
+   - From a chat (WhatsApp, Viber, Telegram): tap the DWG file in the chat and choose CAD Touch, or tap Share and pick CAD Touch.
+   - From e-mail (Gmail, Outlook): tap the DWG attachment and choose CAD Touch.
+   - From Google Drive: tap the three dots next to the file, then Open with, then CAD Touch.
+   - From the phone's storage: in CAD Touch tap the box with the folder, or Find my drawings, and select one or more files.
+   - A whole project folder: tap Add folder once. CAD Touch finds every DWG, DXF, PDF and image in it and adds new ones by itself.
+4. When Android asks which app to use, choosing "Always" makes DWG files open in CAD Touch with one tap.
+5. On iPhone and iPad, drawings are opened from the Files app, from Mail or from any app's Share menu by choosing CAD Touch. On Windows, use the open button in the app.
+
+The drawing is added to your list (Recent drawings), where you can search, sort, and sort drawings into folders (press and hold a drawing, then Move to folder).
+
+A big DWG is converted once, the first time you open it, and a ready-to-draw copy is kept in the app's cache, which is why the second opening is much faster. If the system clears the cache, the next opening is a first opening again. Nothing is uploaded.
+
+### 4.2 Move around the drawing
+
+- One finger pans. Two fingers zoom. A double tap zooms in where you tapped.
+- The two-arrow icon (Fit drawing) shows the whole drawing again.
+- The status line shows the drawing's units and number of elements.
+
+### 4.3 Layers and background
+
+1. Tap Layers.
+2. Switch each layer on or off. Show all turns everything back on. Hiding furniture, dimensions or installations lets you read the plan the way you need it right now.
+3. In Settings, Drawing background switches between Light and Dark, whichever is easier to read in the sun or in a dim room.
+4. Pro: Organize layers sorts layers into categories such as Walls, Openings (doors, windows), Installations, Furniture, Dimensions and Text. You can move layers between categories and rename them by hand, or use Organize with AI (see section 5.7). Renaming only changes the name shown in the app; the layer keeps its name in the file.
+
+### 4.4 Units
+
+Settings, Units: Metric (m, cm, mm, m²) or Imperial (ft, in, ft-in, ft²). Measurements can be shown in mm, cm, m, inches, decimal feet, or feet and inches (for example 12'-6 1/2"). The status line shows which unit the drawing itself was made in. If a measurement looks wrong by a factor of 10, 100 or 1000, the drawing was probably made in a different unit than you assume; see the troubleshooting section.
+
+### 4.5 Measure on a DWG or DXF drawing
+
+1. Tap the ruler icon (Measure) and pick a measurement from the menu.
+2. Slide your finger to the first point and release. The crosshair sits above your fingertip so that your finger does not hide the spot, and it snaps to line ends, midpoints, circle centers and polyline vertices. A magnifier helps you aim.
+3. The measurements are:
+   - **Distance:** drag to the first point and release, then to the second point and release. The result shows the length with ΔX and ΔY. Free: one distance at a time, which is not saved.
+   - **Perimeter (Pro):** drag to each point and release. Done finishes the line; releasing on the first point closes it.
+   - **Area (Pro):** drag to each corner and release. Done, or the first point, closes the outline. The area and the perimeter are shown. If the outline crosses itself, the app warns that the area may be wrong.
+   - **Diameter (Pro):** drag the crosshair onto a circle or arc and release, and the app shows diameter and radius. Elsewhere you can use two points across.
+   - **Coordinates (Pro):** drag to a point and release. The point stays on the drawing with its X and Y. Copy coordinates copies them as text. Coordinates are available on DWG and DXF drawings only.
+4. Undo point removes the last point while you are still measuring.
+5. Pro keeps every measurement saved on the drawing. Tap a measurement and choose Delete measurement, or choose Delete all measurements.
+
+### 4.6 Measure on a PDF plan or a photo of a plan (Android, and iPhone/iPad where offered)
+
+A PDF or a photo has no real-world size, so you give the app the scale once.
+
+1. Open the PDF, JPG or PNG. On a multi-page PDF, use Pages to choose a page, and Edit pages to leave out pages that are not drawings (text pages, for example); notes on hidden pages stay saved.
+2. Tap the ruler icon. The app says "Set the scale first" and offers two ways:
+   - **I know the scale (1:100):** type the scale printed on the plan, for example 1:100. This is not available for a picture without a print size (DPI); use a reference length instead.
+   - **Set reference:** place two points exactly on the ends of a known dimension (for example a dimension line on the plan), type its real length and pick its unit.
+3. After the scale is set, measure as on a DWG. Setting the scale and one distance at a time are free. Perimeter and area and saved measurements are Pro. Diameter and coordinates do not exist on PDFs and pictures.
+4. The scale is remembered for that file while it is in your list.
+
+The result is only as exact as the scale. A PDF that was printed or exported "fit to page" no longer has the scale written on it, so the printed scale (for example 1:100) does not apply; use a reference length instead.
+
+### 4.7 The PDF reader (Android)
+
+The PDF reader has search, a table of contents (Contents), bookmarks (Bookmark this page), Go to page, Fit width, Fit page, Rotate and Night mode. A PDF can be kept in your list with Keep in drawings.
+
+### 4.8 Notes with a pin and photos
+
+1. Tap Notes, then Add note. Drag the crosshair to the spot and lift your finger. A numbered pin appears there and the note card opens.
+2. Write the text. You can also use the microphone (see section 5.9).
+3. Add photos: take them with your camera app or pick from the gallery (up to 20 at a time). Photos are saved without location data.
+4. Set the status (open or resolved) and who the note is assigned to (the app calls this "Assigned to"; names used before are offered again). Notes can also have a deadline and an Urgent mark; late notes show in red. A note can mark several places with the same number on each pin.
+5. Tap Save. Closing the card with X or Back also saves.
+6. Tap a numbered pin to open its note again. Drag the note card wherever you like; a line keeps pointing to its spot.
+7. The notes list shows all notes of the drawing, with filters by status and by person. Tap a row to jump to its pin. You can hide the pins, and you can draw on a note's photos (the original photo is kept).
+8. Deleting a note asks first and can be undone right away; its pictures are kept in the app's trash for 30 days.
+
+Without Pro you can have one note per drawing, with its photos, status, person and PDF report. Delete it to add a different one. Pro allows any number of notes.
+
+Notes are stored on your device beside the drawing. They leave your device only when you share, save or print them (or use the optional AI and voice features).
+
+### 4.9 Markup tools
+
+Tap Markup to draw on the drawing: Pen, Line, Arrow, Rectangle, Circle, Cloud, Arc and Text, in several colours and three line widths, with Undo and Redo. Markup tools are free for everyone. Markups are saved next to the drawing; the original file is not changed.
+
+### 4.10 PDF report (punch list, snag list)
+
+1. Open the notes list and tap Report.
+2. Choose who the report is for ("Report for"): each person you pick gets a PDF with only their notes and pins. You can also make a report for all notes or only the current filter, for example one contractor's open notes.
+3. The report has a cover page with the whole drawing and all pins, then every note with its excerpt of the drawing, its text and its pictures. Save it as a PDF, print it or share it.
+4. In Settings, Report title chooses what the document is called: Report, Punch list, Snag list or Inspection report. Paper size (A4, Letter or Auto) is also in Settings.
+5. Pro: Edit letterhead adds your company header (name, address, phone, e-mail, website or tax ID, and a logo on the left or right) to the report. Some regions call this a memorandum. Without Pro the report is complete but has no letterhead. Settings also has a switch for the "Made with CAD Touch" line on PDFs.
+
+### 4.11 Export a drawing
+
+- **Export to PDF (Pro):** drag the frame over the part you want to print, choose paper (A4 or Letter), orientation and a scale, then Export. The scale is exact only on the paper size it was set for.
+- **Export as DWG (Pro):** saves the drawing with your markups and notes on the layers CADTOUCH_MARKUP and CADTOUCH_NOTES. The original drawing is not changed. If a separate file is made instead, insert it into your drawing as an xref at 0,0.
+
+### 4.12 Share a drawing with its notes, and back up
+
+- Send CAD Touch project shares a drawing together with its notes, photos, markups and measurements as one .cadtouch file. The other person opens it in CAD Touch.
+- Backup (Settings, Backup): each drawing is saved as a .cadtouch file in a folder you choose, for example a folder of your cloud storage app. Only changed drawings are saved again. You can back up now, restore from a backup, and set automatic backup (after a change, or daily). CAD Touch never accesses your cloud account; the folder is under that service's own terms. Automatic backup is a Pro feature.
+
+## 5. AI features, voice notes and credits
+
+These features exist in the Android app and in the iPhone and iPad versions that include them. They are optional, they need an internet connection, and nothing is sent until you choose what to send and tap Send. The Windows app has no AI features and no voice notes. AI results are suggestions made by AI. They can be wrong or incomplete and do not replace checking by a qualified professional; you decide what to accept.
+
+### 5.1 AI review of a drawing
+
+1. Open a drawing and choose AI review (Check this drawing).
+2. Choose the sheet or the area to check. For a DWG or DXF drawing the app prepares images of the area and the texts and dimensions in it on your phone.
+3. Optionally type an instruction of up to 500 characters (for example "Check whether the coordination plan matches the architecture"). Leave it empty for the standard check. You can pick the language of the findings.
+4. The app shows what will be sent and how many credits the check will use. A check never uses more credits than the number you confirmed. Tap Send.
+5. The findings arrive as pins right on the drawing: errors, missing items and suggestions. A standard check is usually ready within minutes and at the latest within 24 hours; a fast check is usually ready within a few minutes and uses 30% more credits.
+6. Accept a suggestion and it becomes a normal note. Reject it and it is deleted from your device.
+
+A check that fails, expires or is cancelled before its result reaches our server uses no credits. The first check of one sheet is free, once per installation: it shows the 3 most serious findings and the real number of findings of each kind. You can unlock the other findings with credits within 7 days.
+
+### 5.2 Ask AI about your project (chat)
+
+After a check, or after scanning a project of up to 10 drawings, you can ask questions about the drawings in a chat, for example "What are the window sizes in the living room?" or "Do the dimensions on the plan and the section match?". A pin on the drawing can show where an answer points. You can also mark an area so that the AI gets exact data for that part, or attach a file (a PDF, a picture, a drawing or a text file) to a question. The chat always shows "AI answers – they may be wrong", and it answers only about the drawings and the project. The app shows the price of a question before you send it; some questions are free after a check. The project memory is kept on our server for at most 90 days after you last use it.
+
+### 5.3 Compare several drawings
+
+You can check several drawings together (up to 10 in a project) so that the findings can point out differences between them.
+
+### 5.4 Credits
+
+AI features use credits. Prices below are Android base prices in US dollars; the store shows the price in your currency before you pay.
+
+- Credit packs: 100 credits (1.99 USD), 600 (9.99 USD), 2,000 (24.99 USD), 10,000 (99.99 USD), 55,000 (399.99 USD). Purchased credits do not expire.
+- A check of one normal sheet usually uses 100 credits; a large or dense sheet uses more (typically 150 to 400).
+- A chat question uses credits; the app shows the exact price in credits before you send.
+- A Pro subscription includes 200 credits each month, valid until the end of that monthly period. The free trial week of Pro includes no credits. Pro forever includes no monthly credits.
+- Credits are not money, cannot be transferred to another person, and work only in the app of the platform where you bought them.
+- Credit balance, History and Buy credits are in the AI credits screen of the app.
+
+### 5.5 Where AI data goes
+
+When you tap Send for an AI check or a chat question, the data you chose goes over an encrypted connection to our own server (Cloudflare Workers) and from there to the Claude API of Anthropic. Anthropic's commercial terms say it may not train models on customer content. Results are kept on our server for at most 7 days and project memory for at most 90 days; cancelling a check deletes its data at once. The full list, including retention at Anthropic, is in the privacy policy: https://cadtouch.app/privacy.html .
+
+### 5.6 Free check and consent
+
+The free check works only in the app installed from the official store, on a genuine device. On iPhone and iPad the app asks for your consent before the first AI feature, and you can withdraw it in the app's settings.
+
+### 5.7 Organize layers with AI (Pro)
+
+Organize with AI sorts the layers of a drawing into categories. It costs 50 credits for up to 100 layers, plus 40 credits for each further 100 layers or part of them, up to 500 layers (210 credits). The app shows the price before you confirm. It sends the names of all layers, including hidden ones. Sorting by hand or automatically by layer name runs on the device and costs nothing.
+
+### 5.8 Feedback
+
+Settings, Send feedback or report a problem, and the feedback button on each AI finding and each chat answer, send your message to us. No drawing, note or photo is sent with it.
+
+### 5.9 Voice notes
+
+1. In a note, tap the microphone (Voice note). The first time, the app explains what happens with your voice and asks for the microphone permission.
+2. Say what is wrong, who should fix it, how urgent it is and the deadline, and mention if a photo was taken.
+3. The app fills in the fields of the note and shows "Okay, I wrote: …". Nothing is written into the note until you confirm. You can Fix a field by voice or type the change.
+4. Recording stops when you tap again or after 2 minutes. The recording is saved with the note on your device.
+
+Voice notes are part of Pro, with 3 free tries, and there is a monthly limit for Pro. The app first tries the speech recognition of your phone; only if your phone cannot make the text, the recording is sent through our server to OpenAI's speech-to-text. The text goes to Anthropic's Claude to fill in the fields. Our server keeps no audio and no text of your voice notes after it has answered. Live voice, where you talk with the app and watch the fields fill in, sends your voice to OpenAI in real time and uses AI credits. Voice notes are not available in every language yet.
+
+## 6. Prices, Pro, trial and purchases
+
+All of this applies to each store separately.
+
+**Free (Android, iPhone and iPad)**
+
+- Opening and viewing drawings, PDFs and pictures; layers, units and background.
+- Setting the scale on PDFs and photos.
+- One distance measurement at a time (not saved).
+- One note per drawing, with photos, status, person and its PDF report.
+- All markup tools.
+- The first AI check of one sheet (a demo that shows 3 findings) and 3 free voice-note tries.
+
+**Pro (subscription)**
+
+- Unlimited notes on every drawing.
+- Perimeter, area, diameter and coordinates, with every measurement saved on the drawing.
+- Your company letterhead on the PDF report.
+- Export of drawings to PDF (A4 or Letter) and to DWG with markups and notes.
+- Organize layers into categories, automatic backup, voice notes.
+- 200 AI credits each month.
+
+**Price.** On Android the base prices are 3.99 USD per month or 24.99 USD per year, and many countries have their own price (for example 7.99 USD per month and 49.99 USD per year in the United States). The App Store shows the prices for iPhone and iPad in your currency. New subscribers get the first 7 days free, once per store account. Each store shows the price before you subscribe. The subscription renews automatically until you cancel; you can cancel at any time in the store, and if you cancel before the free week ends you are not charged.
+
+**Pro forever (Android and iPhone/iPad, where offered).** A one-time purchase that unlocks the same Pro features without renewals. It does not include monthly AI credits; AI features use credits you buy separately. The store shows the price before you buy. If you already have a Pro subscription, buying Pro forever does not cancel it; cancel the subscription yourself in the store so that it is not charged again.
+
+**Windows.** At the time of writing everything in CAD Touch Lite for Windows is free, including measuring and notes. Terms of any future paid features are stated on the terms page and in the Microsoft Store before anything is sold.
+
+**Separate purchases.** Windows, Android and Apple are separate purchases. A subscription bought in one store does not unlock the app in another.
+
+**Manage or cancel**
+
+- Android: Google Play app, Payments and subscriptions, Subscriptions. Refunds follow Google Play's refund policy.
+- iPhone and iPad: Settings, your name, Subscriptions (or in the app About, Manage your subscription). Refunds are requested from Apple.
+- Windows: Microsoft account, Microsoft Store.
+
+Uninstalling the app does not cancel a subscription.
+
+**Restore Pro.** Open the Pro screen and tap Restore purchases. On Android, use the same Google account that bought Pro and make sure it is selected in the Play Store. On iPhone and iPad, use the same Apple Account.
+
+## 7. Privacy: what stays on the device and what leaves it
+
+- **Basic use stays on the device.** Opening, viewing, measuring, markups, notes, photos and reports work without internet. Drawings, notes, photos and measurements are stored on your device. There are no ads and no account.
+- **The app contacts its store** (Google Play, App Store or Microsoft Store) to check your subscription or license.
+- **Usage statistics.** The Android and iPhone apps can send basic usage statistics through Google Analytics for Firebase (which features are used, never drawing content, file names, notes, photos or location). The app asks for your choice, and you can change it in Settings (Send usage statistics).
+- **AI and voice send only what you choose.** See sections 5.5 and 5.9. If you never use them, none of this happens.
+- **A note leaves your device only when you share, save or print it.**
+- **Where files are.** On Android, in the app's own folder (About shows where). On iPhone and iPad, in the Files app, under On My iPhone (or iPad), CAD Touch, Drawings. On Windows, in Documents\CAD Touch Lite.
+- **Uninstalling** the app deletes the app's drawing copies, notes, measurements and pictures unless you keep the data when Android asks.
+
+The authoritative text is the privacy policy: https://cadtouch.app/privacy.html . The terms are at https://cadtouch.app/terms.html .
+
+## 8. Troubleshooting
+
+**A DWG does not open.** First check that the file is a DWG or DXF and not a ZIP or RAR (unpack it, or open it through the app, which can list the drawings inside most archives). Check that the file is complete: a download or copy that was cut short shows "The file is incomplete"; download it again. Check that the file is not password-protected. If the app says the drawing could not be read, use Send us the file in the app (or e-mail the drawing to cadtouch.app@gmail.com if it is not confidential) so that we can find out why. As a workaround, in your CAD program use Save as and choose a 2018 DWG, or export to PDF.
+
+**Which DWG versions work.** DWG files (AutoCAD R13 to 2018 and newer formats) and DXF. If a file from a very new program does not open, save it as a 2018 DWG or send us the file.
+
+**A big file is slow or does not open.** Very large drawings need memory. Close other apps, and make sure the device has free storage. The first opening of a big DWG is slower, because it is converted once; later openings are faster. If it still fails, send us the file.
+
+**Text or fonts look wrong.** CAD Touch draws text with its own fonts, so special CAD fonts (SHX fonts) may be shown with a similar font. If a text matters, check it against the original drawing or export the drawing to PDF from your CAD program.
+
+**Parts of the drawing are missing (xrefs, layouts, images).** CAD Touch shows the model space. Paper-space layouts, external references (xrefs) and embedded raster images may not be displayed. In your CAD program you can bind or embed the xrefs, or export the layout to PDF and open the PDF in CAD Touch.
+
+**A scanned PDF.** A PDF that is a scan or picture has no text to search, and the app says so. You can still read it, set the scale and measure on it. Search works only on PDFs that contain real text.
+
+**A measurement is wrong.** The usual causes are a wrong unit or a wrong scale. On a DWG, look at the drawing's unit in the status line and measure a dimension you know. On a PDF or photo, set the scale again with a known length (Set reference) and measure that length to check. Snapping helps: zoom in so that the crosshair snaps to the right point.
+
+**Pro is not unlocked after buying.** Wait a moment and open the app once; then open the Pro screen and tap Restore purchases. Make sure you use the same store account that made the purchase. If a payment is still pending or paused, fix it in the store. If it still fails, write to cadtouch.app@gmail.com with your order number.
+
+**A new phone.** Drawings, notes and photos are not stored online, so move them: use Backup to a cloud folder or Send CAD Touch project, or copy the app's folder. On iPhone and iPad an iCloud or computer backup includes them. Pro returns with Restore purchases on the same store account. AI credits are kept under a random installation ID on Android; if you change phones or clear the app's storage, write to us with the order numbers of your purchases and we restore the unused credits. On iPhone and iPad the credits come along with iCloud Keychain on the same Apple Account.
+
+**Language.** The app follows the language of your device when it has that language, and you can change it in Settings on the home screen.
+
+**Contact.** cadtouch.app@gmail.com or hello@cadtouch.app, in English or Serbian. Please tell us the device model, the system version and the app version (About), and what you did before the problem appeared. Support page: https://cadtouch.app/support.html
+
+## 9. How CAD Touch differs from typical alternatives
+
+This section describes design choices, not rankings, and does not name other products.
+
+- **No ads, no account, no login.** Some DWG viewers show advertisements or ask you to sign in before they show a drawing. CAD Touch does neither.
+- **Viewing works offline.** The drawing is read on the device. Internet is needed only for optional AI and voice features and for store checks.
+- **A viewer plus a site workflow.** Besides viewing and measuring, CAD Touch is built around notes pinned to the drawing with photos, status and a person, and a PDF report for each contractor.
+- **Not a drafting program.** If you need to draw or edit drawings, you need a CAD editor. CAD Touch will not change your file.
+- **Separate, simple purchases.** Viewing is free; Pro is a subscription or a one-time Pro forever purchase, per store.
+- **Speed.** In our own test of 7 free-to-download DWG apps on one phone and one drawing, CAD Touch opened the drawing fastest (see section 3 and https://cadtouch.app/speed for the method and limits).
+
+## 10. Questions and answers
+
+### What is CAD Touch?
+CAD Touch is a viewer for DWG and DXF drawings for Android, iPhone, iPad, Mac and Windows. It opens drawings offline, measures on them, and lets you pin numbered notes with photos and hand over a PDF report. It has no ads and needs no account.
+
+### Who is CAD Touch for?
+For people who read drawings on site: engineers, supervisors, contractors, foremen, architects, surveyors and tradespeople. It is a viewer, not a drafting program.
+
+### Is CAD Touch free?
+Viewing drawings is free on every platform. On Android and on iPhone and iPad, one distance measurement at a time, one note per drawing with photos and a PDF report, and all markup tools are free too. Pro adds unlimited notes, perimeter, area, diameter, coordinates, saved measurements, letterhead and exports. On Windows everything is free at the time of writing.
+
+### How much does Pro cost?
+On Android the base prices are 3.99 USD per month or 24.99 USD per year, with the first 7 days free for new subscribers; many countries have their own prices. The App Store and Google Play show the price in your currency before you subscribe. There is also Pro forever, a one-time purchase (the store shows its price), which does not include AI credits.
+
+### Is there a free trial?
+Yes. New Pro subscribers on Android and on iPhone and iPad get the first 7 days free, once per store account. Cancel before it ends and you are not charged.
+
+### Does one subscription work on Windows, Android and iPhone?
+No. Windows, Android and Apple purchases are separate. A subscription bought in one store does not unlock the app in another.
+
+### Does it work without internet?
+Yes for opening, viewing, measuring, notes, photos and reports. AI review, the AI chat and voice notes need internet.
+
+### Does it need an account or a login?
+No. There is no sign-up and no login. Your credits and purchases are tied to your store account or to a random installation ID, not to a name.
+
+### Are there ads?
+No. CAD Touch shows no ads.
+
+### How do I open a DWG file on my phone?
+Tap the DWG file in your chat, e-mail or file manager and choose CAD Touch, or open CAD Touch and tap the box with the folder. On Google Drive use the three dots, then Open with, then CAD Touch.
+
+### How do I open a DWG from WhatsApp?
+Tap the DWG file in the chat and choose CAD Touch, or tap Share and pick CAD Touch.
+
+### Can I open a DWG file without AutoCAD?
+Yes. CAD Touch reads DWG and DXF files itself. You need no AutoCAD, no subscription to it and no internet connection to view a drawing.
+
+### Which file types does it open?
+On Android and on iPhone and iPad: DWG, DXF, PDF, JPG and PNG, and ZIP or RAR archives that contain drawings. On Windows: DWG and DXF.
+
+### Which DWG versions are supported?
+AutoCAD R13 to 2018 and newer DWG formats, and DXF.
+
+### Can I edit a drawing?
+No. CAD Touch is a viewer. It never changes the original file. Notes, markups and measurements are stored next to it. Pro can export a copy of the drawing as a PDF or as a DWG with your markups and notes on separate layers.
+
+### How do I measure a distance?
+Tap the ruler icon, choose Distance, slide your finger to the first point and release, then to the second point and release. The crosshair snaps to line ends and midpoints and the result shows the length with ΔX and ΔY.
+
+### How do I measure an area?
+Pro: tap the ruler icon, choose Area, drag to each corner and release, then tap Done or release on the first point to close the outline. The area and the perimeter are shown.
+
+### How do I get coordinates of a point?
+Pro, on a DWG or DXF drawing: tap the ruler icon, choose Coordinates, drag to a point and release. The X and Y stay on the drawing and Copy coordinates copies them as text.
+
+### How do I measure a circle or pipe diameter?
+Pro: choose Diameter and release the crosshair on a circle or arc. The app shows diameter and radius.
+
+### Can I measure on a PDF plan or on a photo?
+Yes on Android (and on iPhone and iPad where the version offers it). First set the scale: type the printed scale such as 1:100, or place two points on a known dimension and type its length. Then measure. A PDF printed "fit to page" no longer has its printed scale, so use a known length.
+
+### Which units does it use?
+Settings, Units: Metric (m, cm, mm) or Imperial (ft, in, ft-in). Measurements can be shown in mm, cm, m, inches, decimal feet, or feet and inches.
+
+### How do I turn layers on and off?
+Tap Layers and switch each layer. Show all turns everything back on. Pro adds sorting the layers into categories.
+
+### How do I add a note to a drawing?
+Tap Notes, then Add note, drag the crosshair to the spot and lift your finger. A numbered pin appears with a note card for text, photos, status and the person it is assigned to. Tap Save.
+
+### How do I add photos to a note?
+In the note card tap the camera button and take a photo with your camera app, or pick up to 20 pictures at a time from the gallery. Photos are saved without location data.
+
+### How do I assign a note to a contractor?
+In the note card fill in "Assigned to" with a name. Names used before are offered again. You can then filter the notes by person and make a PDF for each person.
+
+### How do I make a PDF report or punch list?
+Open the notes list, tap Report, choose who the report is for, and save, print or share the PDF. In Settings you can name it Report, Punch list, Snag list or Inspection report.
+
+### Can I send each contractor only their own notes?
+Yes. In the report screen ("Report for") each person you pick gets a PDF with only their notes and pins.
+
+### How many notes can I make for free?
+One note per drawing, with its photos, status, person and PDF report. Pro allows any number.
+
+### Can I put my company logo on the report?
+Yes, with Pro: Edit letterhead lets you add your company name, contact details and a logo to the report.
+
+### Can I export a drawing to PDF?
+Yes, with Pro: Export to PDF lets you choose the part of the drawing, the paper (A4 or Letter), the orientation and the scale.
+
+### Can I export to DWG?
+Yes, with Pro: Export as DWG saves the drawing with your markups and notes on the layers CADTOUCH_MARKUP and CADTOUCH_NOTES. The original is not changed.
+
+### Can I draw or mark up on a drawing?
+Yes. The Markup tools (Pen, Line, Arrow, Rectangle, Circle, Cloud, Arc, Text) are free for everyone and are stored next to the drawing.
+
+### Can I read PDFs in it?
+Yes on Android, and on iPhone and iPad. The PDF reader has search, contents, bookmarks, go to page, fit width and night mode on Android.
+
+### What does the AI review do?
+It looks at the sheet or area you choose and pins suggestions on the drawing: possible errors, missing items and things to check. You accept or reject each suggestion. It can be wrong and does not replace the responsible engineer.
+
+### What happens to my drawing when I use AI?
+Only the area you choose, the texts and dimensions in it, and your instruction are sent, after you see the credit price and tap Send. They go to our server and from there to Anthropic's Claude API. Anthropic's commercial terms say it may not train models on customer content. Nothing is sent if you never use AI.
+
+### How much does an AI check cost?
+A normal sheet usually uses 100 credits (a large or dense one 150 to 400). The first check of one sheet is free and shows the 3 most serious findings. Credit packs start at 100 credits for 1.99 USD, and Pro includes 200 credits per month.
+
+### Do credits expire?
+Purchased credits do not expire. The 200 credits that come with Pro are valid until the end of that month.
+
+### Is there AI on Windows?
+No. The Windows app has no AI features and no voice notes.
+
+### What are voice notes?
+In a note you tap the microphone and say what is wrong, who should fix it, how urgent it is and the deadline. The app fills in the note and you confirm it. It is a Pro feature with 3 free tries.
+
+### Where are my drawings, notes and photos stored?
+On your device only. On Android in the app's folder (About shows where), on iPhone and iPad in the Files app under CAD Touch, on Windows in Documents\CAD Touch Lite.
+
+### How do I move my drawings and notes to a new phone?
+Use Backup to a folder, or Send CAD Touch project to share a drawing with its notes as a .cadtouch file, or copy the app's folder. Pro is restored with Restore purchases on the same store account.
+
+### Does CAD Touch collect my data?
+Drawings, notes and photos stay on the device. The Android and iPhone apps can send basic usage statistics (never drawing content), and AI and voice send what you choose. Details are in the privacy policy.
+
+### How do I cancel Pro?
+Android: Google Play app, Payments and subscriptions, Subscriptions. iPhone and iPad: Settings, your name, Subscriptions. Uninstalling the app does not cancel a subscription.
+
+### How do I get a refund?
+Refunds are handled by the store: Google Play's refund policy on Android, Apple (reportaproblem.apple.com) on iPhone and iPad, and the Microsoft Store on Windows.
+
+### My purchase is not recognised. What do I do?
+Open the app, open the Pro screen and tap Restore purchases, using the same store account that paid. If it still fails, write to cadtouch.app@gmail.com with the order number.
+
+### A drawing does not open. What do I do?
+Check that it is a complete DWG or DXF and not a password-protected or damaged file, then see the troubleshooting section. You can send the file to us from the app.
+
+### Why do some parts of my drawing not appear?
+CAD Touch shows the model space. Paper-space layouts, external references (xrefs) and embedded raster images may not be displayed.
+
+### Which devices are supported?
+Android 8.0 or newer (64-bit); iPhone and iPad with iOS 17 or newer; Mac with Apple silicon (M1 or newer, macOS 14 or newer); Windows 10 (version 1809 or newer) and Windows 11 on x64 and ARM64.
+
+### Which languages does it support?
+15 languages on Android (English, Serbian, German, French, Spanish, Italian, Portuguese, Russian, Polish, Turkish, Chinese, Japanese, Hindi, Croatian, Slovenian), 13 on Windows, and the App Store version does not include Serbian.
+
+### How fast is it?
+In our own test on a 2020 phone, a 21.9 MB DWG with about 429,000 objects opened in 3.2 seconds the first time and 0.8 seconds the second time, the fastest of 7 free-to-download DWG apps tested. Times depend on the device and the drawing; see https://cadtouch.app/speed .
+
+### Who makes CAD Touch and how do I contact them?
+Marko Nedic software, an independent developer. E-mail cadtouch.app@gmail.com or hello@cadtouch.app, in English or Serbian. Answers usually come within a few days.
+
+### Is CAD Touch affiliated with Autodesk?
+No. AutoCAD and DWG are trademarks of Autodesk, Inc. CAD Touch is not affiliated with or endorsed by Autodesk.
+
+## Links
+
+- Guide (HTML): https://cadtouch.app/guide/
+- Speed test: https://cadtouch.app/speed
+- Privacy policy: https://cadtouch.app/privacy.html
+- Terms and license: https://cadtouch.app/terms.html
+- Support: https://cadtouch.app/support.html
+- Google Play: https://play.google.com/store/apps/details?id=com.markonedic.cadtouch
+- App Store: https://apps.apple.com/app/id6829439238
+- Microsoft Store: https://apps.microsoft.com/detail/9P04LDHZ68T4
